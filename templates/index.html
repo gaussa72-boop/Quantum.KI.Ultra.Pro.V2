@@ -26,6 +26,25 @@ body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opac
 @media(max-width:640px){.top{min-height:64px;gap:8px;padding-inline:12px}.brand{font-size:15px;min-width:125px}.badge{font-size:12px;padding:7px 9px}.engine{font-size:13px;padding:10px 11px}.main{padding-top:clamp(66px,12vh,110px)}.hero h1{letter-spacing:-1.3px}.composer-wrap{margin-top:clamp(58px,12vh,100px)}.composer{border-radius:21px;padding:9px 10px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
 </style>
+<style id="gauss-no-overlap-ui-v1">
+/* Shared responsive action rail: floating controls stay outside form/composer areas. */
+#ai-tools-dock{top:12px!important;right:12px!important;bottom:auto!important;left:auto!important;z-index:2147483001!important}
+#ultima-central-profile-link{top:62px!important;right:12px!important;bottom:auto!important;left:auto!important;z-index:2147483001!important;max-width:calc(100vw - 24px)!important}
+#humanitarian-donation-launch{top:110px!important;right:12px!important;bottom:auto!important;left:auto!important;z-index:2147483001!important;max-width:calc(100vw - 24px)!important;white-space:normal!important}
+#unify-pwa-tools{top:158px!important;right:12px!important;bottom:auto!important;left:auto!important;z-index:2147483001!important;display:flex!important;flex-wrap:wrap!important;gap:8px!important;max-width:calc(100vw - 24px)!important}
+#ai-tools-dock details,#humanitarian-donation-panel{max-height:calc(100dvh - 180px)!important;overflow:auto!important}
+#input-area,#chat-input-area,.chat-input-area,.chat-composer,.composer,[class*="chat-composer"],[class*="message-input"],form[role="search"]{position:relative!important;z-index:2!important;display:flex!important;flex-wrap:nowrap!important;align-items:center!important;gap:8px!important;max-width:100%!important}
+#input-area input,#input-area textarea,#chat-input-area input,#chat-input-area textarea,.chat-composer input,.chat-composer textarea,.composer input,.composer textarea{flex:1 1 auto!important;min-width:0!important;max-width:100%!important}
+#input-area button,#chat-input-area button,.chat-composer button,.composer button{position:relative!important;flex:0 0 auto!important;min-height:44px!important}
+@media(max-width:600px){
+ #ai-tools-dock{top:10px!important;right:10px!important;left:auto!important}
+ #ultima-central-profile-link{top:58px!important;right:10px!important;font-size:12px!important}
+ #humanitarian-donation-launch{top:104px!important;right:10px!important;font-size:12px!important}
+ #unify-pwa-tools{top:150px!important;right:10px!important;left:10px!important;justify-content:flex-start!important}
+ #unify-pwa-tools a,#unify-pwa-tools button{min-height:42px!important;padding:9px 11px!important}
+}
+@media(prefers-reduced-motion:reduce){#ai-tools-dock *,#unify-pwa-tools *{transition:none!important}}
+</style>
 </head>
 <body><div class="app">
 <header class="top">
